@@ -1,3 +1,3 @@
 ## About
 
-## How to write a YAML
+## How to write a YAML file
