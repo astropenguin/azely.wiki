@@ -1,1 +1,1 @@
-Welcome to the azely wiki!
+Welcome to the Azely's wiki!
